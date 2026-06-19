@@ -233,3 +233,22 @@ footer .bot a{font-size:13px;color:#9FAE9C}
 @media(max-width:480px){footer .cols{grid-template-columns:1fr}footer .bot{flex-direction:column;align-items:flex-start}}
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* bloomzy shop section */
+.shop{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;
+  border:1px solid var(--line);background:#FBFAF5;padding:40px}
+.shop .kick{color:var(--green)}.shop .kick .dot{background:var(--green)}
+.shop h2{font-family:var(--serif);font-weight:500;font-size:1.7rem;margin:14px 0 10px;letter-spacing:-.01em}
+.shop p{color:var(--ink-soft);margin:0;max-width:48ch}
+.shop .btn{margin-top:22px}
+.shop-links{display:flex;flex-direction:column;gap:1px;background:var(--line);border:1px solid var(--line)}
+.shop-links a{background:var(--paper);padding:14px 16px;text-decoration:none;color:var(--ink);
+  display:flex;flex-direction:column;gap:2px;transition:background .15s}
+.shop-links a:hover{background:#fff}
+.shop-links b{font-family:var(--serif);font-weight:500;font-size:1.06rem}
+.shop-links span{font-size:12.5px;color:var(--green);letter-spacing:.01em}
+@media(max-width:760px){.shop{grid-template-columns:1fr;gap:26px;padding:28px}}
+
+/* footer shop link */
+footer .shoplink{display:inline-block;margin-top:10px;color:#E7C2CC;text-decoration:none;font-size:13.5px}
+footer .shoplink:hover{text-decoration:underline}
