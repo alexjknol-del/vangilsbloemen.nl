@@ -2,7 +2,6 @@ services:
   - type: web
     name: vangilsbloemen
     runtime: static
-    # De site is al gebouwd (statische bestanden), dus geen build nodig.
     buildCommand: ""
     staticPublishPath: .
     pullRequestPreviewsEnabled: false
